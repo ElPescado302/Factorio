@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini-Factorio - Mundo abierto</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="menu">
+  <div id="menu-caja">
+    <div id="menu-logo"><img src="logo.png" alt="SOLG"><span>MINI-FACTORIO</span></div>
+    <div id="menu-panel"></div>
+  </div>
+</div>
+<div id="pausa">
+  <div id="pausa-panel">
+    <div class="tit">Pausa</div>
+    <button class="btn verde" id="p-seguir">Continuar</button>
+    <button class="btn" id="p-guardar">Guardar partida</button>
+    <button class="btn" id="p-salir">Guardar y salir al menú</button>
+  </div>
+</div>
+<script src="menu.js"></script>
+<script src="juego.js"></script>
+</body>
+</html>
